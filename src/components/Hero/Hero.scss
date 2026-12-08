@@ -1,0 +1,43 @@
+.hero {
+    max-width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+
+    &__right {
+        width: 470px;
+
+        &__title {
+            font-family: Open Sans;
+            font-weight: 700;
+            font-size: 30px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            color: #000000;
+        }
+        
+        &__text {
+            margin-bottom: 30px;
+            font-family: Open Sans;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: 0%;
+            color: #000000;
+        }
+        
+        &__link {
+            background-color: #00BAFC;
+            padding: 8px;
+            border-radius: 5px;
+            font-family: Open Sans;
+            font-weight: 700;
+            font-size: 15px;
+            line-height: 24px;
+            letter-spacing: 0%;
+            color: #FFFFFF;
+            text-decoration: none;
+        }
+    }
+    
+}

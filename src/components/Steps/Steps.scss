@@ -1,0 +1,86 @@
+.steps {
+    width: 1300px;
+    margin-top: 100px;
+
+    &__title {
+        text-align: center;
+        font-family: Open Sans;
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 130%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #000000;
+    }
+    
+    &__text {
+        width: 719px;
+        margin: 0 auto;
+        font-family: Open Sans;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #000000;
+    }
+    
+    &__item {
+        width: 832px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 50px;
+
+        &__left {
+            width: 500px;
+
+            &__title {
+                font-family: Open Sans;
+                font-weight: 700;
+                font-size: 20px;
+                line-height: 130%;
+                letter-spacing: 0%;
+                color: #000000;
+            }
+            
+            &__text {
+                font-family: Open Sans;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 24px;
+                letter-spacing: 0%;
+                color: #000000;
+            }
+        }
+        
+    }
+    
+    
+    &__bottom__title {
+        text-align: center;
+        margin-top: 50px;
+        padding: 0;
+        font-family: Open Sans;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 130%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #000000;
+    }
+    
+    &__bottom__text {
+        width: 719px;
+        margin: 0 auto;
+        padding: 0;
+        text-align: center;
+        font-family: Open Sans;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #000000;
+    }
+}
